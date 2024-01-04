@@ -1,0 +1,1 @@
+[RSIbot.py description](https://github.com/VittoPonto/tradingBots/wiki/RSIbot)
